@@ -7,9 +7,9 @@ more modernise this
 
 ---
 <img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
-- 🔭 I’m currently working on **ServSync**
+- 🔭 I’m currently working on **NLDB**
 
-- 🌱 I’m currently learning **MERN Stack**
+- 🌱 I’m currently learning **React Native**
 
 - 📫 How to reach me **irushadilshan2@gmail.com**
 
