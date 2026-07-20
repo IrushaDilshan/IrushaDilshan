@@ -20,7 +20,7 @@ more modernise this
 
 <h3 align="center">Connect with me<img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="100px"> </h2></h3> 
 <p align="center">
-<a href="https://linkedin.com/in/irusha dilshan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="irusha dilshan" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/irusha-vidanapathirana-a15645354/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="irusha dilshan" height="30" width="40" /></a>
 <a href="https://fb.com/irusha.dilshan.vidanapathirana" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="irusha.dilshan.vidanapathirana" height="30" width="40" /></a>
 <a href="https://instagram.com/iru__sha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="iru__sha" height="30" width="40" /></a>
 <a href="https://www.youtube.com/c/vehiclesaleinsrilanka1631" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="vehiclesaleinsrilanka1631" height="30" width="40" /></a>
